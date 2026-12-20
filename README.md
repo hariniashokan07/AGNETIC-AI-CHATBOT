@@ -58,6 +58,9 @@ An AI-powered Agentic Chatbot designed to understand user queries, generate inte
 Keep your API keys private. Never upload your ".env" file to GitHub.
 
 👩‍💻 Author
+## 📸 Project Screenshots
+
+![Agentic AI Chatbot](screenshots/chatbot.png)
 
 Harini Ashokan
 
